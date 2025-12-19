@@ -1,0 +1,126 @@
+@import 'colors/one-dark.css';
+
+* {
+  border: none;
+  border-radius: 0px;
+  
+  font-family: "Adwaita Sans", "JetBrainsMono Nerd Font Propo", sans-serif;
+  font-weight: bold;
+
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+
+
+  }
+
+
+window#waybar 
+{
+  background: transparent;
+}
+
+tooltip 
+{
+  background: @bg-main;
+  border: 1px solid @bg-soft;
+  border-radius: 12px;
+}
+
+tooltip label 
+{
+  color: @fg-main;
+  padding: 6px;
+}
+
+#workspaces
+{
+  background-color: @bg-main;
+  padding: 3px 3px;
+  margin: 0px 0px;
+  border-radius: 18px;
+  border: 1px solid @bg-alt;
+  color: @fg-main;
+}
+
+#workspaces button 
+{
+  padding: 0px 6px;
+  margin: 0px 3px;
+  border-radius: 50px;
+  color: transparent;
+  background-color: @bg-alt;
+  transition: all 0.3s ease-in-out;
+
+}
+
+#workspaces button.active
+{
+  padding: 0px 6px;
+  margin: 0px 3px;
+  background-color: @accent-blue;
+  color: @bg-main;
+  min-width: 50px;
+  transition: all 0.3s ease-in-out;
+  font-size: 13px;
+}
+
+#workspaces button:hover
+{
+  background-color: @accent-cyan;
+  color: @bg-main;
+  border-radius: 16px;
+  min-width: 50px;
+  background-size: 400% 400%;
+
+}
+
+#workspaces button.urgent
+{
+  background-color: @warning;
+  color: @bg-main;
+  border-radius: 16px;
+  min-width: 50px;
+  background-size: 400% 400%;
+  transition: all 0.3s ease-in-out;
+}
+
+
+
+
+#pulseaudio,
+#network,
+#custom-notification,
+#wlr-taskbar,
+#tray,
+#clock
+{
+  background-color: @bg-main;
+  padding: 0 15px 0 15px;
+  margin: 0 15px 0 0;
+  border-radius: 50px;
+  border: 1px solid @bg-alt;
+
+}
+
+#clock
+{
+  color: @accent-warm;
+}
+
+#custom-notification
+{
+  color:@fg-main;
+}
+
+#pulseaudio
+{
+  color:@accent-warm;
+}
+
+#network
+{
+  color:@accent-warm;
+}
+
+
