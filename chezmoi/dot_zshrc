@@ -26,3 +26,5 @@ export EDITOR=nvim
 export VISUAL=nvim
 export PATH=/home/zmyd/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/var/lib/flatpak/exports/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl
 export PATH=/home/zmyd/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/var/lib/flatpak/exports/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl
+# Apply pywal colors in kitty
+[[ -n "$KITTY_WINDOW_ID" ]] && cat ~/.cache/wal/sequences
